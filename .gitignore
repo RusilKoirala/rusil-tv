@@ -1,0 +1,4 @@
+out/
+*.keystore
+*.mp4
+.DS_Store
